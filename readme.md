@@ -2,7 +2,7 @@
 
 **FreeTimeGPT** is a mood-aware, AI-powered assistant that helps users discover meaningful, fun, or calming activities when they have free time — based on their current emotional state. Whether you're bored, anxious, excited, or just curious, FreeTimeGPT offers structured, actionable ideas to elevate your day.
 
----
+--
 
 ## 🚀 Features
 
