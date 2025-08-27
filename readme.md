@@ -61,3 +61,11 @@
   ],
   "affirmation": "Free time is a gift — use it to explore something new."
 }
+
+
+
+
+## zero shot prompt 
+
+Prompt:
+"You are a career counselor. Suggest three suitable career paths for a first-year Computer Science student who is interested in Artificial Intelligence, enjoys problem-solving, and wants to work on impactful projects in the future."
